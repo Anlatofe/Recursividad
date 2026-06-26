@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Recursividad"/>
+        <attribute name="authors" value="ANLATOFE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-06-12 07:38:17 p.&#8239;m."/>
+        <attribute name="created" value="QU5MQVRPRkU7QUlST0tBOzIwMjYtMDYtMDU7MDk6MzA6NDMgcC7igK9tLjsxMDcwNA=="/>
+        <attribute name="edited" value="QU5MQVRPRkU7QUlST0tBOzIwMjYtMDYtMTI7MDc6Mzg6MTcgcC7igK9tLjs2OzEwODIy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <output expression="Factorial(n)" newline="True"/>
+        </body>
+    </function>
+    <function name="Factorial" type="Integer" variable="Multiplicacion">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Multiplicacion" type="Integer" array="False" size=""/>
+            <if expression="n == 1">
+                <then>
+                    <assign variable="Multiplicacion" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="Multiplicacion" expression="n * Factorial(n-1)"/>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="Modulo" type="None" variable="">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="x, Suma" type="Integer" array="False" size=""/>
+            <if expression="x &lt; 10">
+                <then>
+                    <assign variable="Suma" expression="x"/>
+                </then>
+                <else>
+                    <assign variable="Suma" expression="x mod(10)"/>
+                    <assign variable="Suma" expression="n mod(10) + Modulo(x/10)"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

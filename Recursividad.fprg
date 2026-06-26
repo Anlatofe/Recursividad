@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Recursividad"/>
+        <attribute name="authors" value="ANLATOFE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-06-05 09:44:21 p.&#8239;m."/>
+        <attribute name="created" value="QU5MQVRPRkU7QUlST0tBOzIwMjYtMDYtMDU7MDk6MzA6NDMgcC7igK9tLjsxMDcwNA=="/>
+        <attribute name="edited" value="QU5MQVRPRkU7QUlST0tBOzIwMjYtMDYtMDU7MDk6NDQ6MjEgcC7igK9tLjszOzEwODE1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <output expression="SumaRecursiva(n)" newline="True"/>
+        </body>
+    </function>
+    <function name="SumaRecursiva" type="Integer" variable="Suma">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Suma" type="Integer" array="False" size=""/>
+            <if expression="n == 1">
+                <then>
+                    <assign variable="Suma" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="Suma" expression="n + SumaRecursiva(n-1)"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
